@@ -1,6 +1,6 @@
 name: un-seal
 base: core24
-version: '6.0.3'
+version: '6.0.4'
 
 title: un-seal
 license: GPL-3.0-only
